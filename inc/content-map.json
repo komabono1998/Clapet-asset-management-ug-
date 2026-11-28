@@ -450,15 +450,15 @@
 },
 "b63": {
 "t": "Subheading",
-"l": "The Clapet Promise",
-"d": "The Clapet Promise",
+"l": "The Clapet Zero-Fraud Guarantee",
+"d": "The Clapet Zero-Fraud Guarantee",
 "s": "Never Buy Land Blindly Again.",
 "n": 64
 },
 "b64": {
 "t": "Paragraph",
-"l": "We do not touch your project capital. Your material budgets remain in…",
-"d": "We do not touch your project capital. Your material budgets remain in secure trust, managed entirely through transparent logs and daily digital audits.",
+"l": "We do not hold or co-mingle your construction or acquisition capital.…",
+"d": "We do not hold or co-mingle your construction or acquisition capital. Your material and purchase budgets remain under your direct control, released only against verified, time-stamped delivery logs and independent registry validations.",
 "s": "Never Buy Land Blindly Again.",
 "n": 65
 },
@@ -879,8 +879,8 @@
 },
 "b3": {
 "t": "Paragraph",
-"l": "A professional, transparent and accountable partner for managing asse…",
-"d": "A professional, transparent and accountable partner for managing assets, supervising projects and coordinating service delivery.",
+"l": "Zero-Fraud Property Management, Construction Supervision, Land Verifi…",
+"d": "Zero-Fraud Property Management, Construction Supervision, Land Verification &amp; Procurement Logistics. The Standard of Trust.",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 4
 },
@@ -928,276 +928,395 @@
 },
 "b10": {
 "t": "Subheading",
-"l": "Our mission",
-"d": "Our mission",
+"l": "Our vision",
+"d": "Our vision",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 11
 },
 "b11": {
 "t": "Paragraph",
-"l": "To deliver reliable property, construction, land, agricultural, and p…",
-"d": "To deliver reliable property, construction, land, agricultural, and procurement services through professional management, transparent processes, and accountable execution.",
+"l": "“To build a future where every local and diaspora investor can acquir…",
+"d": "“To build a future where every local and diaspora investor can acquire land, construct property, and manage assets in Uganda with absolute certainty and zero risk of fraud.”",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 12
 },
 "b12": {
 "t": "Subheading",
-"l": "Our vision",
-"d": "Our vision",
+"l": "Our mission",
+"d": "Our mission",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 13
 },
 "b13": {
 "t": "Paragraph",
-"l": "To become a trusted multi-service asset management partner for indivi…",
-"d": "To become a trusted multi-service asset management partner for individuals, businesses, institutions, and investors across Uganda and the wider East African region.",
+"l": "“To protect and grow our clients' investments by delivering rigorous …",
+"d": "“To protect and grow our clients' investments by delivering rigorous on-the-ground due diligence, transparent construction oversight, and real-time digital accountability across every property, farm, and procurement project.”",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 14
 },
 "b14": {
 "t": "Label",
-"l": "Our philosophy",
-"d": "Our philosophy",
+"l": "The Clapet Zero-Fraud Guarantee",
+"d": "The Clapet Zero-Fraud Guarantee",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 15
 },
 "b15": {
 "t": "Quote",
-"l": "We believe good asset management begins with understanding the client…",
-"d": "We believe good asset management begins with understanding the client's objectives, establishing clear responsibilities, maintaining accurate records, and communicating promptly when decisions or corrective actions are required.",
+"l": "“We do not hold or co-mingle your construction or acquisition capital…",
+"d": "“We do not hold or co-mingle your construction or acquisition capital. Your material and purchase budgets remain under your direct control, released only against verified, time-stamped delivery logs and independent registry validations.”",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 16
 },
 "b16": {
 "t": "Label",
-"l": "The Clapet Code",
-"d": "The Clapet Code",
+"l": "Core values",
+"d": "Core values",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 17
 },
 "b17": {
 "t": "Heading",
-"l": "Our core values",
-"d": "Our core values",
+"l": "What we hold ourselves to",
+"d": "What we hold ourselves to",
 "s": "About CLAPET ASSET MANAGEMENT UG - SMC",
 "n": 18
 },
 "b18": {
 "t": "Subheading",
-"l": "Integrity",
-"d": "Integrity",
-"s": "Our core values",
+"l": "Uncompromising Integrity",
+"d": "Uncompromising Integrity",
+"s": "What we hold ourselves to",
 "n": 19
 },
 "b19": {
 "t": "Paragraph",
-"l": "We act honestly, protect clients' interests within our agreed respons…",
-"d": "We act honestly, protect clients' interests within our agreed responsibilities, and communicate material risks openly.",
-"s": "Our core values",
+"l": "We never touch client project capital directly and operate with zero …",
+"d": "We never touch client project capital directly and operate with zero tolerance for kickbacks, inflated quotes, or hidden fees.",
+"s": "What we hold ourselves to",
 "n": 20
 },
 "b20": {
 "t": "Subheading",
-"l": "Transparency",
-"d": "Transparency",
-"s": "Our core values",
+"l": "Radical Transparency",
+"d": "Radical Transparency",
+"s": "What we hold ourselves to",
 "n": 21
 },
 "b21": {
 "t": "Paragraph",
-"l": "We promote clear agreements, understandable costs, documented decisio…",
-"d": "We promote clear agreements, understandable costs, documented decisions, and accessible reports.",
-"s": "Our core values",
+"l": "Every site visit, land boundary check, and material delivery is backe…",
+"d": "Every site visit, land boundary check, and material delivery is backed by unedited, time-stamped visual evidence inside our live Client Portal.",
+"s": "What we hold ourselves to",
 "n": 22
 },
 "b22": {
 "t": "Subheading",
-"l": "Accountability",
-"d": "Accountability",
-"s": "Our core values",
+"l": "Institutional Compliance",
+"d": "Institutional Compliance",
+"s": "What we hold ourselves to",
 "n": 23
 },
 "b23": {
 "t": "Paragraph",
-"l": "We establish responsibilities, track agreed deliverables, and documen…",
-"d": "We establish responsibilities, track agreed deliverables, and document outstanding actions.",
-"s": "Our core values",
+"l": "We operate strictly within Ugandan law, maintaining full URSB registr…",
+"d": "We operate strictly within Ugandan law, maintaining full URSB registration, URA tax compliance, and PPDA bidding eligibility.",
+"s": "What we hold ourselves to",
 "n": 24
 },
 "b24": {
 "t": "Subheading",
-"l": "Client-focused service",
-"d": "Client-focused service",
-"s": "Our core values",
+"l": "Accountability by Design",
+"d": "Accountability by Design",
+"s": "What we hold ourselves to",
 "n": 25
 },
 "b25": {
 "t": "Paragraph",
-"l": "We consider each client's objectives, circumstances, budget, and pref…",
-"d": "We consider each client's objectives, circumstances, budget, and preferred reporting arrangements.",
-"s": "Our core values",
+"l": "We separate estimates from actuals and establish clear, documented sc…",
+"d": "We separate estimates from actuals and establish clear, documented scopes of work and approval limits before any project begins.",
+"s": "What we hold ourselves to",
 "n": 26
 },
 "b26": {
 "t": "Subheading",
-"l": "Professionalism",
-"d": "Professionalism",
-"s": "Our core values",
+"l": "Client Stewardship",
+"d": "Client Stewardship",
+"s": "What we hold ourselves to",
 "n": 27
 },
 "b27": {
 "t": "Paragraph",
-"l": "We encourage careful planning, competent service delivery, appropriat…",
-"d": "We encourage careful planning, competent service delivery, appropriate documentation, and continuous improvement.",
-"s": "Our core values",
+"l": "We treat every shilling, plot of land, and building block as if it we…",
+"d": "We treat every shilling, plot of land, and building block as if it were our own personal investment.",
+"s": "What we hold ourselves to",
 "n": 28
 },
 "b28": {
-"t": "Subheading",
-"l": "Reliability",
-"d": "Reliability",
-"s": "Our core values",
+"t": "Label",
+"l": "3-Year Roadmap",
+"d": "3-Year Roadmap",
+"s": "What we hold ourselves to",
 "n": 29
 },
 "b29": {
-"t": "Paragraph",
-"l": "We work towards agreed timelines and communicate promptly when circum…",
-"d": "We work towards agreed timelines and communicate promptly when circumstances affect delivery.",
-"s": "Our core values",
+"t": "Heading",
+"l": "Strategic corporate objectives",
+"d": "Strategic corporate objectives",
+"s": "What we hold ourselves to",
 "n": 30
 },
 "b30": {
-"t": "Label",
-"l": "Leadership & governance",
-"d": "Leadership &amp; governance",
-"s": "Our core values",
+"t": "Paragraph",
+"l": "Where we are taking the company, and the standard we hold ourselves t…",
+"d": "Where we are taking the company, and the standard we hold ourselves to on the way.",
+"s": "Strategic corporate objectives",
 "n": 31
 },
 "b31": {
-"t": "Heading",
-"l": "Accountable leadership.",
-"d": "Accountable leadership.",
-"s": "Our core values",
+"t": "Subheading",
+"l": "Zero-Dispute Land Standard",
+"d": "Zero-Dispute Land Standard",
+"s": "Strategic corporate objectives",
 "n": 32
 },
 "b32": {
-"t": "List item",
-"l": "Managing Director's approved biography and photograph",
-"d": "Managing Director's approved biography and photograph",
-"s": "Accountable leadership.",
+"t": "Paragraph",
+"l": "Maintain a 100% clean track record on all land titles verified throug…",
+"d": "Maintain a 100% clean track record on all land titles verified through our structured 30-day due diligence protocol.",
+"s": "Strategic corporate objectives",
 "n": 33
 },
 "b33": {
-"t": "List item",
-"l": "Management team profiles, qualifications and operational responsibili…",
-"d": "Management team profiles, qualifications and operational responsibilities",
-"s": "Accountable leadership.",
+"t": "Subheading",
+"l": "Digital-First Oversight",
+"d": "Digital-First Oversight",
+"s": "Strategic corporate objectives",
 "n": 34
 },
 "b34": {
-"t": "List item",
-"l": "Verified professional partnerships",
-"d": "Verified professional partnerships",
-"s": "Accountable leadership.",
+"t": "Paragraph",
+"l": "Deliver 100% of project reporting, material audits, and variation app…",
+"d": "Deliver 100% of project reporting, material audits, and variation approvals through our authenticated, permission-checked Client Portal.",
+"s": "Strategic corporate objectives",
 "n": 35
 },
 "b35": {
-"t": "List item",
-"l": "Company governance and accountability arrangements",
-"d": "Company governance and accountability arrangements",
-"s": "Accountable leadership.",
+"t": "Subheading",
+"l": "Regional Corridor Expansion",
+"d": "Regional Corridor Expansion",
+"s": "Strategic corporate objectives",
 "n": 36
 },
 "b36": {
 "t": "Paragraph",
-"l": "Leadership profiles are published as approved by each individual.",
-"d": "Leadership profiles are published as approved by each individual.",
-"s": "Accountable leadership.",
+"l": "Scale operations from Kampala and Wakiso into major regional growth h…",
+"d": "Scale operations from Kampala and Wakiso into major regional growth hubs across Uganda including Entebbe, Jinja, Mbarara, and Gulu.",
+"s": "Strategic corporate objectives",
 "n": 37
 },
 "b37": {
-"t": "Subheading",
-"l": "Company profile download",
-"d": "Company profile download",
-"s": "Accountable leadership.",
+"t": "Label",
+"l": "Leadership & governance",
+"d": "Leadership &amp; governance",
+"s": "Strategic corporate objectives",
 "n": 38
 },
 "b38": {
-"t": "Paragraph",
-"l": "A corporate profile PDF — identity, mission, values, service portfoli…",
-"d": "A corporate profile PDF — identity, mission, values, service portfolio, management contacts, verified credentials and procurement capabilities — is available on request.",
-"s": "Accountable leadership.",
+"t": "Heading",
+"l": "Accountable leadership.",
+"d": "Accountable leadership.",
+"s": "Strategic corporate objectives",
 "n": 39
 },
 "b39": {
-"t": "Link / button",
-"l": "Request the company profile",
-"d": "Request the company profile",
+"t": "List item",
+"l": "Managing Director's approved biography and photograph",
+"d": "Managing Director's approved biography and photograph",
 "s": "Accountable leadership.",
 "n": 40
 },
 "b40": {
-"t": "Label",
-"l": "FAQs",
-"d": "FAQs",
+"t": "List item",
+"l": "Management team profiles, qualifications and operational responsibili…",
+"d": "Management team profiles, qualifications and operational responsibilities",
 "s": "Accountable leadership.",
 "n": 41
 },
 "b41": {
-"t": "Heading",
-"l": "Common questions answered",
-"d": "Common questions answered",
+"t": "List item",
+"l": "Verified professional partnerships",
+"d": "Verified professional partnerships",
 "s": "Accountable leadership.",
 "n": 42
 },
 "b42": {
-"t": "Link / button",
-"l": "See all FAQs →",
-"d": "See all FAQs →",
-"s": "Common questions answered",
+"t": "List item",
+"l": "Company governance and accountability arrangements",
+"d": "Company governance and accountability arrangements",
+"s": "Accountable leadership.",
 "n": 43
 },
 "b43": {
-"t": "Label",
-"l": "Start the conversation",
-"d": "Start the conversation",
-"s": "Common questions answered",
+"t": "Paragraph",
+"l": "Leadership profiles are published as approved by each individual.",
+"d": "Leadership profiles are published as approved by each individual.",
+"s": "Accountable leadership.",
 "n": 44
 },
 "b44": {
-"t": "Heading",
-"l": "Have a property, project, land, farm, or supply requirement?",
-"d": "Have a property, project, land, farm, or supply requirement?",
-"s": "Common questions answered",
+"t": "Subheading",
+"l": "Company profile download",
+"d": "Company profile download",
+"s": "Accountable leadership.",
 "n": 45
 },
 "b45": {
 "t": "Paragraph",
-"l": "Let us understand your needs and help you identify the right service …",
-"d": "Let us understand your needs and help you identify the right service arrangement.",
-"s": "Have a property, project, land, farm, or supply…",
+"l": "Our corporate profile (PDF, 4 pages): vision and mission, the Zero-Fr…",
+"d": "Our corporate profile (PDF, 4 pages): vision and mission, the Zero-Fraud Guarantee, core values, the six services, the three-year roadmap and official contact details.",
+"s": "Accountable leadership.",
 "n": 46
 },
 "b46": {
 "t": "Link / button",
-"l": "Submit a Project Brief →",
-"d": "Submit a Project Brief →",
-"s": "Have a property, project, land, farm, or supply…",
+"l": "Download the company profile (PDF)",
+"d": "Download the company profile (PDF)",
+"s": "Accountable leadership.",
 "n": 47
 },
 "b47": {
 "t": "Link / button",
-"l": "Request a Consultation",
-"d": "Request a Consultation",
-"s": "Have a property, project, land, farm, or supply…",
+"l": "Request a printed copy",
+"d": "Request a printed copy",
+"s": "Accountable leadership.",
 "n": 48
 },
 "b48": {
+"t": "Label",
+"l": "Corporate contact",
+"d": "Corporate contact",
+"s": "Accountable leadership.",
+"n": 49
+},
+"b49": {
+"t": "Heading",
+"l": "Official registration & contact",
+"d": "Official registration &amp; contact",
+"s": "Accountable leadership.",
+"n": 50
+},
+"b50": {
+"t": "Table cell",
+"l": "Registered entity",
+"d": "Registered entity",
+"s": "Official registration & contact",
+"n": 51
+},
+"b51": {
+"t": "Table cell",
+"l": "CLAPET ASSET MANAGEMENT UG - SMC",
+"d": "CLAPET ASSET MANAGEMENT UG - SMC",
+"s": "Official registration & contact",
+"n": 52
+},
+"b52": {
+"t": "Table cell",
+"l": "Headquarters",
+"d": "Headquarters",
+"s": "Official registration & contact",
+"n": 53
+},
+"b53": {
+"t": "Table cell",
+"l": "Operating hours",
+"d": "Operating hours",
+"s": "Official registration & contact",
+"n": 54
+},
+"b54": {
+"t": "Table cell",
+"l": "Executive desk",
+"d": "Executive desk",
+"s": "Official registration & contact",
+"n": 55
+},
+"b55": {
+"t": "Table cell",
+"l": "Official website",
+"d": "Official website",
+"s": "Official registration & contact",
+"n": 56
+},
+"b56": {
+"t": "Table cell",
+"l": "clapetassets.com",
+"d": "<a href=\"https://clapetassets.com\">clapetassets.com</a>",
+"s": "Official registration & contact",
+"n": 57
+},
+"b57": {
+"t": "Label",
+"l": "FAQs",
+"d": "FAQs",
+"s": "Official registration & contact",
+"n": 58
+},
+"b58": {
+"t": "Heading",
+"l": "Common questions answered",
+"d": "Common questions answered",
+"s": "Official registration & contact",
+"n": 59
+},
+"b59": {
+"t": "Link / button",
+"l": "See all FAQs →",
+"d": "See all FAQs →",
+"s": "Common questions answered",
+"n": 60
+},
+"b60": {
+"t": "Label",
+"l": "Start the conversation",
+"d": "Start the conversation",
+"s": "Common questions answered",
+"n": 61
+},
+"b61": {
+"t": "Heading",
+"l": "Have a property, project, land, farm, or supply requirement?",
+"d": "Have a property, project, land, farm, or supply requirement?",
+"s": "Common questions answered",
+"n": 62
+},
+"b62": {
+"t": "Paragraph",
+"l": "Let us understand your needs and help you identify the right service …",
+"d": "Let us understand your needs and help you identify the right service arrangement.",
+"s": "Have a property, project, land, farm, or supply…",
+"n": 63
+},
+"b63": {
+"t": "Link / button",
+"l": "Submit a Project Brief →",
+"d": "Submit a Project Brief →",
+"s": "Have a property, project, land, farm, or supply…",
+"n": 64
+},
+"b64": {
+"t": "Link / button",
+"l": "Request a Consultation",
+"d": "Request a Consultation",
+"s": "Have a property, project, land, farm, or supply…",
+"n": 65
+},
+"b65": {
 "t": "Link / button",
 "l": "WhatsApp Our Team",
 "d": "WhatsApp Our Team",
 "s": "Have a property, project, land, farm, or supply…",
-"n": 49
+"n": 66
 }
 },
 "services": {
@@ -6432,101 +6551,108 @@
 },
 "g32": {
 "t": "List item",
-"l": "Projects",
-"d": "<a href=\"projects.php\">Projects</a>",
+"l": "Company Profile (PDF)",
+"d": "<a href=\"assets/docs/Clapet_Corporate_Company_Profile.pdf\" download>Company Profile (PDF)</a>",
 "s": "Menu & footer",
 "n": 31
 },
 "g33": {
 "t": "List item",
-"l": "Land & Properties",
-"d": "<a href=\"properties.php\">Land &amp; Properties</a>",
+"l": "Projects",
+"d": "<a href=\"projects.php\">Projects</a>",
 "s": "Menu & footer",
 "n": 32
 },
 "g34": {
 "t": "List item",
-"l": "Partners",
-"d": "<a href=\"partners.php\">Partners</a>",
+"l": "Land & Properties",
+"d": "<a href=\"properties.php\">Land &amp; Properties</a>",
 "s": "Menu & footer",
 "n": 33
 },
 "g35": {
 "t": "List item",
-"l": "Resources",
-"d": "<a href=\"resources.php\">Resources</a>",
+"l": "Partners",
+"d": "<a href=\"partners.php\">Partners</a>",
 "s": "Menu & footer",
 "n": 34
 },
 "g36": {
 "t": "List item",
-"l": "Contact Us",
-"d": "<a href=\"contact.php\">Contact Us</a>",
+"l": "Resources",
+"d": "<a href=\"resources.php\">Resources</a>",
 "s": "Menu & footer",
 "n": 35
 },
 "g37": {
 "t": "List item",
-"l": "Client Portal",
-"d": "<a href=\"portal.php\">Client Portal</a>",
+"l": "Contact Us",
+"d": "<a href=\"contact.php\">Contact Us</a>",
 "s": "Menu & footer",
 "n": 36
 },
 "g38": {
 "t": "List item",
-"l": "Privacy Policy",
-"d": "<a href=\"legal.php\">Privacy Policy</a>",
+"l": "Client Portal",
+"d": "<a href=\"portal.php\">Client Portal</a>",
 "s": "Menu & footer",
 "n": 37
 },
 "g39": {
-"t": "Subheading",
-"l": "Contact",
-"d": "Contact",
+"t": "List item",
+"l": "Privacy Policy",
+"d": "<a href=\"legal.php\">Privacy Policy</a>",
 "s": "Menu & footer",
 "n": 38
 },
 "g40": {
-"t": "Link / button",
-"l": "WhatsApp us",
-"d": "WhatsApp us",
+"t": "Subheading",
+"l": "Contact",
+"d": "Contact",
 "s": "Menu & footer",
 "n": 39
 },
 "g41": {
 "t": "Link / button",
-"l": "Privacy",
-"d": "Privacy",
+"l": "WhatsApp us",
+"d": "WhatsApp us",
 "s": "Menu & footer",
 "n": 40
 },
 "g42": {
 "t": "Link / button",
-"l": "Terms",
-"d": "Terms",
+"l": "Privacy",
+"d": "Privacy",
 "s": "Menu & footer",
 "n": 41
 },
 "g43": {
 "t": "Link / button",
-"l": "Disclaimers",
-"d": "Disclaimers",
+"l": "Terms",
+"d": "Terms",
 "s": "Menu & footer",
 "n": 42
 },
 "g44": {
 "t": "Link / button",
-"l": "Admin login",
-"d": "Admin login",
+"l": "Disclaimers",
+"d": "Disclaimers",
 "s": "Menu & footer",
 "n": 43
 },
 "g45": {
+"t": "Link / button",
+"l": "Admin login",
+"d": "Admin login",
+"s": "Menu & footer",
+"n": 44
+},
+"g46": {
 "t": "Paragraph",
 "l": "Designed and maintained by Santos Junior (BONO TECHNOLOGIES)",
 "d": "<em>Designed and maintained by Santos Junior (BONO TECHNOLOGIES)</em>",
 "s": "Menu & footer",
-"n": 44
+"n": 45
 }
 }
 }

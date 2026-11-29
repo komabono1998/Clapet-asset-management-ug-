@@ -11,7 +11,7 @@ function h(?string $v): string { return htmlspecialchars((string)$v, ENT_QUOTES 
 function site_defaults(): array {
     return [
         'phone'   => env('CONTACT_PHONE', '+256 785 274 288'),
-        'email'   => env('CONTACT_EMAIL', 'Okunamatthew72@gmail.com'),
+        'email'   => env('CONTACT_EMAIL', 'info@clapetassets.com'),
         'address' => env('CONTACT_ADDRESS', 'Kampala, Uganda'),
         'wa'      => env('CONTACT_WHATSAPP', '256751299076'),
         'hours'   => env('CONTACT_HOURS', 'Mon – Fri · 8:00 – 17:00 (EAT)'),

@@ -14,8 +14,22 @@
       if(o)window.scrollTo(0,0);
     });
   }
+  /* the menu bar scrolls sideways on narrower screens and would clip the dropdown, so pin the menu under its button */
+  function placeDD(p){
+    var b=$('button.dd',p),m=$('.dd-menu',p);if(!b||!m)return;
+    if(window.innerWidth>1320){m.style.position=m.style.top=m.style.left='';return}
+    var r=b.getBoundingClientRect();
+    m.style.position='fixed';m.style.top=r.bottom+'px';
+    m.style.left=Math.max(8,Math.min(r.left-10,window.innerWidth-m.offsetWidth-8))+'px';
+  }
+  $$('.has-dd').forEach(function(p){
+    ['mouseenter','focusin'].forEach(function(ev){p.addEventListener(ev,function(){placeDD(p)})});
+  });
+  window.addEventListener('resize',function(){$$('.has-dd').forEach(placeDD)});
+  var navEl=$('.nav');if(navEl)navEl.addEventListener('scroll',function(){$$('.has-dd').forEach(placeDD)});
   $$('.has-dd > button.dd').forEach(function(b){
     b.addEventListener('click',function(e){
+      placeDD(b.parentNode);
       e.preventDefault();
       if(window.innerWidth<=760){location.href='services.php';return}
       var p=b.parentNode,o=p.classList.toggle('open');

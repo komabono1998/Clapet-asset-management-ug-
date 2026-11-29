@@ -156,7 +156,7 @@ def header(active):
         if label == "Our Services":
             dd = "".join('<a href="%s.html"><i>%02d</i>%s</a>' % (s[0], i + 1, SVC_SHORT[s[0]]) for i, s in enumerate(SERVICES))
             cls = " active" if active.startswith("svc") else ""
-            items.append('<div class="has-dd"><button class="dd%s" aria-haspopup="true" aria-expanded="false">Our Services ▾</button><div class="dd-menu">%s<a href="services.html"><i>＋</i>All services overview</a></div></div>' % (cls, dd))
+            items.append('<div class="has-dd"><a class="dd-link%s" href="services.html">Our Services</a><button class="dd dd-caret" type="button" aria-label="Show the services menu" aria-haspopup="true" aria-expanded="false">▾</button><div class="dd-menu">%s<a href="services.html"><i>＋</i>All services overview</a></div></div>' % (cls, dd))
         else:
             items.append('<a href="%s"%s>%s</a>' % (href, ' class="active"' if active == href else '', label))
     mob = '<a class="mob-only" href="portal.html">Client Portal</a><a class="mob-only" href="contact.html#brief" style="color:var(--clapet-gold-d)">Submit a Project Brief →</a>'

@@ -16,7 +16,7 @@
   }
   /* the menu bar scrolls sideways on narrower screens and would clip the dropdown, so pin the menu under its button */
   function placeDD(p){
-    var b=$('button.dd',p),m=$('.dd-menu',p);if(!b||!m)return;
+    var b=$('.dd-link',p),m=$('.dd-menu',p);if(!b||!m)return;
     if(window.innerWidth>1320){m.style.position=m.style.top=m.style.left='';return}
     var r=b.getBoundingClientRect();
     m.style.position='fixed';m.style.top=r.bottom+'px';
@@ -31,7 +31,6 @@
     b.addEventListener('click',function(e){
       placeDD(b.parentNode);
       e.preventDefault();
-      if(window.innerWidth<=760){location.href='services.php';return}
       var p=b.parentNode,o=p.classList.toggle('open');
       b.setAttribute('aria-expanded',o);
     });

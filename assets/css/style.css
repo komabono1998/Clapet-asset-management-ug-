@@ -575,3 +575,9 @@ h1,h2,h3,h4,p,li{overflow-wrap:break-word}
 .vals5>*{grid-column:span 2}.vals5>*:nth-child(n+4){grid-column:span 3}
 @media (max-width:900px){.vals5{grid-template-columns:repeat(2,minmax(0,1fr))}.vals5>*,.vals5>*:nth-child(n+4){grid-column:auto}}
 @media (max-width:560px){.vals5{grid-template-columns:1fr}}
+
+/* "Our Services": the label is a normal link to the services page; the caret (or hovering) opens the list */
+.has-dd{display:flex;align-items:center}
+.nav .has-dd .dd-link{padding-right:2px}
+.nav .has-dd button.dd-caret{padding:10px 5px 10px 2px;font-size:.7rem;color:var(--clapet-gold-d)}
+@media (max-width:760px){.has-dd .dd-caret{display:none}.nav .has-dd .dd-link{padding-right:11px}}

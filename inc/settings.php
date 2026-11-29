@@ -57,11 +57,11 @@ function slot_image(string $slot): ?array {
     $raw = is_file("$root/storage/settings.json") ? (json_decode((string)file_get_contents("$root/storage/settings.json"), true) ?: []) : [];
     $o = $raw['images'][$slot] ?? null;
     if ($o && !empty($o['file']) && is_file("$root/" . $o['file'])) {
-        return ['file' => $o['file'], 'alt' => $o['alt'] ?? '', 'credit' => $o['credit'] ?? ''];
+        return ['file' => $o['file'] . '?v=' . (int)@filemtime("$root/" . $o['file']), 'alt' => $o['alt'] ?? '', 'credit' => $o['credit'] ?? ''];
     }
     $cr = is_file("$root/assets/img/credits.json") ? (json_decode((string)file_get_contents("$root/assets/img/credits.json"), true) ?: []) : [];
     if (is_file("$root/assets/img/$slot.jpg")) {
-        return ['file' => "assets/img/$slot.jpg",
+        return ['file' => "assets/img/$slot.jpg?v=" . (int)@filemtime("$root/assets/img/$slot.jpg"),
                 'alt'    => ($o['alt'] ?? '') !== '' ? $o['alt'] : ($cr[$slot]['alt'] ?? ''),
                 'credit' => $o !== null && array_key_exists('credit', $o) ? $o['credit'] : ($cr[$slot]['credit'] ?? '')];
     }
